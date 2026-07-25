@@ -1,0 +1,13 @@
+{
+  "name": "Solana Dev",
+  "symbol": "SOLDEV",
+  "description": "Educational devnet-only token created in the Solana Dev learning lab. Not affiliated with Solana. Devnet fake-value token for experimentation only.",
+  "image": "https://raw.githubusercontent.com/KingWisdom01/soldev-token-assets/main/logo.png",
+  "attributes": [],
+  "properties": {
+    "files": [
+      { "uri": "https://raw.githubusercontent.com/KingWisdom01/soldev-token-assets/main/logo.png", "type": "image/png" }
+    ],
+    "category": "image"
+  }
+}
